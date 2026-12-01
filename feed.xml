@@ -5,8 +5,17 @@
     <link>https://jaredmodstorage.github.io/writing/</link>
     <description>First-party writing on self-storage operations, accountable artificial intelligence, and operator-shaped software.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:16:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:05:14 GMT</lastBuildDate>
     <atom:link href="https://jaredmodstorage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The AI Predicted a Packing Supply Shortage. Was There Still Time to Restock?</title>
+      <link>https://jaredmodstorage.github.io/writing/ai-forecast-replenishment-deadline-self-storage/</link>
+      <guid isPermaLink="true">https://jaredmodstorage.github.io/writing/ai-forecast-replenishment-deadline-self-storage/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:05:14 GMT</pubDate>
+      <dc:creator>Jared Mastroianni</dc:creator>
+      <category domain="https://jaredmodstorage.github.io/writing/topics/governance/">Identity and governance</category>
+      <description>Evaluate a self-storage forecast at the last time an operator could still act, and keep model accuracy separate from replenishment readiness.</description>
+    </item>
     <item>
       <title>The Phone Report Says Answered. Did the Caller Reach a Person?</title>
       <link>https://jaredmodstorage.github.io/writing/self-storage-call-answer-reconciliation/</link>
