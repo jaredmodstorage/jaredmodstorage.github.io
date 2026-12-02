@@ -5,8 +5,17 @@
     <link>https://jaredmodstorage.github.io/writing/</link>
     <description>First-party writing on self-storage operations, accountable artificial intelligence, and operator-shaped software.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:09:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:03:22 GMT</lastBuildDate>
     <atom:link href="https://jaredmodstorage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When One Storage Unit Becomes Two, Retire the Old Listing First</title>
+      <link>https://jaredmodstorage.github.io/writing/self-storage-unit-split-inventory-cutover/</link>
+      <guid isPermaLink="true">https://jaredmodstorage.github.io/writing/self-storage-unit-split-inventory-cutover/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:03:22 GMT</pubDate>
+      <dc:creator>Jared Mastroianni</dc:creator>
+      <category domain="https://jaredmodstorage.github.io/writing/topics/governance/">Identity and governance</category>
+      <description>A portfolio procedure for retiring a divided storage unit and releasing its replacements without selling overlapping space.</description>
+    </item>
     <item>
       <title>Possible Rodent Droppings? Keep the Broom Put Away</title>
       <link>https://jaredmodstorage.github.io/writing/suspected-rodent-droppings-self-storage/</link>
