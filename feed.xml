@@ -5,8 +5,17 @@
     <link>https://jaredmodstorage.github.io/writing/</link>
     <description>First-party writing on self-storage operations, accountable artificial intelligence, and operator-shaped software.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:04:30 GMT</lastBuildDate>
     <atom:link href="https://jaredmodstorage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Stop Double-Booking the Manager Who Covers Two Storage Sites</title>
+      <link>https://jaredmodstorage.github.io/writing/shared-manager-appointment-capacity-self-storage/</link>
+      <guid isPermaLink="true">https://jaredmodstorage.github.io/writing/shared-manager-appointment-capacity-self-storage/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:04:30 GMT</pubDate>
+      <dc:creator>Jared Mastroianni</dc:creator>
+      <category domain="https://jaredmodstorage.github.io/writing/topics/governance/">Identity and governance</category>
+      <description>A booking control and test sheet for storage operators whose staff cover appointments at more than one facility.</description>
+    </item>
     <item>
       <title>How to Return Found Keys at a Storage Facility</title>
       <link>https://jaredmodstorage.github.io/writing/found-keys-claim-verification-self-storage/</link>
