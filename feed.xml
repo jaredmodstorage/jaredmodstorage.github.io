@@ -5,8 +5,17 @@
     <link>https://jaredmodstorage.github.io/writing/</link>
     <description>First-party writing on self-storage operations, accountable artificial intelligence, and operator-shaped software.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:08:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:09:45 GMT</lastBuildDate>
     <atom:link href="https://jaredmodstorage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When the Same Storage Door Needs a Second Repair</title>
+      <link>https://jaredmodstorage.github.io/writing/self-storage-repeat-repair-warranty-callback/</link>
+      <guid isPermaLink="true">https://jaredmodstorage.github.io/writing/self-storage-repeat-repair-warranty-callback/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:09:45 GMT</pubDate>
+      <dc:creator>Jared Mastroianni</dc:creator>
+      <category domain="https://jaredmodstorage.github.io/writing/topics/governance/">Identity and governance</category>
+      <description>A portfolio workflow for linking repeat repairs, preserving warranty notice and reviewing charges without delaying customer service.</description>
+    </item>
     <item>
       <title>When a Bird Gets Into a Storage Building</title>
       <link>https://jaredmodstorage.github.io/writing/bird-inside-self-storage-building/</link>
