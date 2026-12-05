@@ -5,8 +5,17 @@
     <link>https://jaredmodstorage.github.io/writing/</link>
     <description>First-party writing on self-storage operations, accountable artificial intelligence, and operator-shaped software.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:07:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:07:49 GMT</lastBuildDate>
     <atom:link href="https://jaredmodstorage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios</title>
+      <link>https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/</link>
+      <guid isPermaLink="true">https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:07:49 GMT</pubDate>
+      <dc:creator>Jared Mastroianni</dc:creator>
+      <category domain="https://jaredmodstorage.github.io/writing/topics/governance/">Identity and governance</category>
+      <description>Build a weekly repair backlog review that shows how long open issues have waited, what still affects customers, and which decisions should move next.</description>
+    </item>
     <item>
       <title>Before a Moving Container Arrives at Your Storage Facility</title>
       <link>https://jaredmodstorage.github.io/writing/portable-moving-container-dropoff-self-storage/</link>

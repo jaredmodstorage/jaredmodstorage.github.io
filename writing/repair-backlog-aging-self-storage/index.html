@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="en-US"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/_next/static/css/index.DQnlzTEM.css" data-rsc-css-href="/_next/static/css/index.DQnlzTEM.css" data-precedence="vite-rsc/importer-resources"/><link rel="stylesheet" href="/_next/static/css/page.BL0EKfsz.css" data-rsc-css-href="/_next/static/css/page.BL0EKfsz.css" data-precedence="vite-rsc/importer-resources"/><title>Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios | Jared Mastroianni</title><meta name="description" content="Build a weekly repair backlog review that shows how long open issues have waited, what still affects customers, and which decisions should move next."/><meta name="robots" content="index, follow"/><meta property="og:title" content="Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios | Jared Mastroianni"/><meta property="og:description" content="Build a weekly repair backlog review that shows how long open issues have waited, what still affects customers, and which decisions should move next."/><meta property="og:url" content="https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/"/><meta property="og:site_name" content="Jared Mastroianni"/><meta property="og:type" content="article"/><meta property="og:locale" content="en_US"/><meta property="article:published_time" content="2026-12-05T13:07:49+00:00"/><meta property="article:modified_time" content="2026-12-05T13:07:49+00:00"/><meta property="article:author" content="https://jaredmodstorage.github.io/about/"/><meta property="og:image" content="https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/037-facility-roll-up-door-technician-listening.png"/><meta property="og:image:width" content="3840"/><meta property="og:image:height" content="2560"/><meta property="og:image:alt" content="A technician talks with two people beside a roll-up door in a storage corridor."/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios | Jared Mastroianni"/><meta name="twitter:description" content="Build a weekly repair backlog review that shows how long open issues have waited, what still affects customers, and which decisions should move next."/><meta name="twitter:image" content="https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/037-facility-roll-up-door-technician-listening.png"/><link rel="shortcut icon" href="/favicon.svg"/><link rel="icon" href="/favicon.svg"/><link rel="canonical" href="https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/"/><link rel="alternate" type="application/rss+xml" title="Jared Mastroianni writing" href="/feed.xml"/>
+<link rel="preload" href="/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2" as="font" type="font/woff2" crossorigin />
+<style data-vinext-fonts>/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-ff2310f5.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-875ccdd4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-52306abf.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Geist Fallback';
+  src: local("Arial");
+  ascent-override: 95.94%;
+  descent-override: 28.16%;
+  line-gap-override: 0.00%;
+  size-adjust: 104.76%;
+}
+
+.__font_geist_19ysh9d { font-family: 'Geist', 'Geist Fallback'; font-style: normal; }
+
+.__variable_geist_19ysh9d { --font-geist-sans: 'Geist', 'Geist Fallback'; }
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-44745446.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Geist Mono Fallback';
+  src: local("Arial");
+  ascent-override: 74.67%;
+  descent-override: 21.92%;
+  line-gap-override: 0.00%;
+  size-adjust: 134.59%;
+}
+
+.__font_geist_mono_1001rt9 { font-family: 'Geist Mono', 'Geist Mono Fallback'; font-style: normal; }
+
+.__variable_geist_mono_1001rt9 { --font-geist-mono: 'Geist Mono', 'Geist Mono Fallback'; }
+</style>
+</head><body class="__variable_geist_19ysh9d __variable_geist_mono_1001rt9"><a class="skip-link" href="#site-content">Skip to content</a><header class="site-header"><a href="/" class="wordmark" aria-label="JM, Jared Mastroianni home"><span aria-hidden="true">JM</span><strong>Jared Mastroianni</strong></a><nav class="desktop-nav" aria-label="Primary navigation"><a href="/about/">About</a><a href="/modstorage/">modSTORAGE</a><a href="/facily/">Facily</a><a href="/facily-os/">Facily OS</a><a href="/writing/" aria-current="page">Writing</a><a href="/research/">Research</a><a href="/speaking/">Speaking</a><a href="/contact/">Contact</a><a href="/media/" class="nav-cta">Media</a></nav><details class="mobile-nav"><summary>Menu <span aria-hidden="true">+</span></summary><nav aria-label="Mobile navigation"><a href="/about/">About</a><a href="/modstorage/">modSTORAGE</a><a href="/facily/">Facily</a><a href="/facily-os/">Facily OS</a><a href="/writing/" aria-current="page">Writing</a><a href="/research/">Research</a><a href="/speaking/">Speaking</a><a href="/contact/">Contact</a><a href="/financial-profile-and-disclosures/">Financial disclosures</a><a href="/media/">Media kit</a><a href="/photos/">Photos</a><a href="/assets/">Assets</a><a href="/publishing-principles/">Publishing principles</a></nav></details></header><main class="site-content" id="site-content" tabindex="-1"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/#article","url":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/","mainEntityOfPage":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/","author":{"@id":"https://jaredmodstorage.github.io/#person"},"publisher":{"@id":"https://jaredmodstorage.github.io/#person"},"isPartOf":{"@id":"https://jaredmodstorage.github.io/#website"},"inLanguage":"en-US","headline":"Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios","datePublished":"2026-12-05T13:07:49+00:00","dateModified":"2026-12-05T13:07:49+00:00","image":{"@id":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/#lead-image"},"description":"Build a weekly repair backlog review that shows how long open issues have waited, what still affects customers, and which decisions should move next."}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"ImageObject","@id":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/#lead-image","name":"Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios","caption":"Discuss the repair and the service customers are still waiting for. AI-generated editorial illustration.","description":"AI-generated contextual editorial image.","contentUrl":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/037-facility-roll-up-door-technician-listening.png","width":3840,"height":2560,"encodingFormat":"image/png","representativeOfPage":true,"creator":{"@type":"Person","@id":"https://jaredmodstorage.github.io/#person","name":"Jared Mastroianni"},"copyrightNotice":"Jared Mastroianni","license":"https://jaredmodstorage.github.io/assets/","acquireLicensePage":"https://jaredmodstorage.github.io/contact/","creditText":"Jared James Mastroianni public image library. All rights reserved."}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Writing","item":"https://jaredmodstorage.github.io/writing/"},{"@type":"ListItem","position":2,"name":"Identity and governance","item":"https://jaredmodstorage.github.io/writing/topics/governance/"},{"@type":"ListItem","position":3,"name":"Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios","item":"https://jaredmodstorage.github.io/writing/repair-backlog-aging-self-storage/"}]}</script><nav class="article-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/writing/">Writing</a></li><li><a href="/writing/topics/governance/">Identity and governance</a></li><li aria-current="page">Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios</li></ol></nav><article class="essay"><header class="essay-header _heading_nul0b_13"><p class="eyebrow">Operating practice<!-- --> · <time dateTime="2026-12-05T13:07:49+00:00">5 December 2026</time></p><h1>Which Repairs Are Still Waiting? A Backlog Review for Self-Storage Portfolios</h1><p class="lede">Build a weekly repair backlog review that shows how long open issues have waited, what still affects customers, and which decisions should move next.</p><div class="byline"><span>By <a href="/about/" rel="author">Jared Mastroianni</a></span><span>10 min read</span></div></header><div class="essay-body _responsive_nul0b_1"><figure class="article-photo"><img src="/writing/repair-backlog-aging-self-storage/037-facility-roll-up-door-technician-listening.png" width="3840" height="2560" alt="A technician talks with two people beside a roll-up door in a storage corridor."><figcaption>Discuss the repair and the service customers are still waiting for. AI-generated editorial illustration.</figcaption></figure><p>In a fictional three-site self-storage portfolio, the regional manager starts Monday with an encouraging number. Last week’s completed repairs took a median of two days. Then a site manager asks whether she should keep directing customers to the far loading bay. The door at the nearer bay has been unavailable for four weeks, and the latest note says a replacement part is still on order. The two-day figure describes last week’s completed repairs accurately. The loading bay was outside that group the whole time.</p>
+<p>Both questions belong on the first page of the weekly maintenance report. How long did completed work take? How long have open problems already waited, and what are customers still working around? Give the second question a report of its own. The regional manager should be able to tell which site needs a decision, which decision it needs and what happens if nobody makes it this week.</p>
+<h2>Count unresolved problems at the same cutoff</h2>
+<p>Pick a recurring cutoff and publish it on the report. An operator might take the snapshot every Monday at 8 a.m. Eastern and show the cutoff in local time at each site. Age is the elapsed calendar time from the first documented report of the unresolved condition to the cutoff. Pick clear band boundaries, such as under seven days, seven to thirteen days, fourteen to twenty-seven days, and twenty-eight days or longer. Use whole elapsed days consistently. Keep a separate count for records with no reliable starting time and give those records a data owner.</p>
+<p>Count one unresolved problem once. An issue at a loading bay may have generated an inspection, a vendor visit and an order for a part. For the backlog, those are three related records under one problem. Keep the work orders for dispatch and cost history and carry the parent issue in the portfolio count. When logs from two systems are joined, preserve both source references. Assign someone to resolve possible duplicates before merging them. Similar wording and nearby unit numbers are weak evidence that two reports describe the same physical problem.</p>
+<p>Keep the original age through vendor changes, rescheduling and partial fixes. If a site resumes service provisionally while a permanent repair remains open, show the revised service impact beside the same clock. If a previously resolved issue recurs, use documented restoration to decide whether to open a new occurrence or restore the original issue to the backlog. When a ticket was closed in error and the interruption continued, the earlier start still describes the wait. An old ticket that was genuinely resolved can provide repair history for a new occurrence without carrying its age forward.</p>
+<p>The U.S. Department of Energy’s operations and maintenance guide describes work-order tracking by equipment and retaining searchable service history as functions of a computerized maintenance management system. Those records provide the raw material. The portfolio still needs to define what gets counted as one issue and how a completed repair is verified locally. <a href="https://www.energy.gov/sites/default/files/2020/04/f74/omguide_complete_w-eo-disclaimer.pdf#page=45">Federal Energy Management Program, Operations &amp; Maintenance Best Practices Guide, chapter 4</a></p>
+<h2>Explain where the count moved</h2>
+<p>Start with last week’s open total. Add new issues and reopenings that returned already resolved or removed records to scope. Subtract verified resolutions and approved removals. The result should match the new open total. For a newly added site, a system migration or a source correction, show the adjustment and name it. Keep scope changes visible, especially if the same report will be used to compare regions. If the figures fail to tie, show the difference and investigate the missing movement before using the totals to assess performance.</p>
+<p>Here is the fictional roll-forward. The three sites began with 24 open issues. During the week, eight new issues entered and one previously closed issue reopened. Nine were verified resolved and two duplicate records were removed. That leaves 22 open issues. A second check counts eight under seven days, six from seven to thirteen days, three from fourteen to twenty-seven days, four at twenty-eight days or longer, and one with age unknown. That also makes 22. Across sites, the split is ten, seven and five. Every line in each view should lead back to the same set of issues.</p>
+<p>Put the two weekly snapshots side by side when an age band grows. Pull the issue IDs that crossed into it, then show which issues left and why. In the fictional portfolio, the oldest band could stay at four even if two old issues were resolved and two others aged into it. If the same four waited through another cutoff, the regional question is which decision failed to move. A count by itself leaves both explanations open.</p>
+<p>Keep removals visible. A resolved item has evidence that the work in scope meets the site’s agreed resolution criteria. A duplicate has a reference to the issue that remains in the count. An item transferred out of scope has a receiving owner or a documented scope change. If you count all three as completed repairs, a week spent cleaning up records can look like a week spent restoring service. If one issue joins and exits during the same interval, it belongs in both movement totals and is absent from the ending backlog.</p>
+<p>Start by reconciling the portfolio and then reconcile each site. A missing issue at one location can cancel out a duplicate at another. When an issue is historically attributed to the wrong site, record an offsetting move between site totals and leave the original report accessible. The corrected report should say which cutoff it represents, when it was corrected and who approved the change. Archive both versions so somebody can reproduce the number discussed at the weekly review.</p>
+<p>The U.S. Government Accountability Office found that unreliable work-order tracking data limited broader analysis of maintenance performance across military installations. Self-storage operators can apply the same reporting discipline at their own scale by checking issue identity, missing dates and unexplained movements before drawing comparisons. <a href="https://files.gao.gov/reports/GAO-26-107255/index.html">GAO, Installation Maintenance, August 2026</a></p>
+<h2>Read the age beside the effect on customers</h2>
+<p>Age tells you how long a problem has been open. Give each issue a separate plain-language description of what someone can or cannot do today. For example, a site could report that the nearer loading bay remains unavailable and the farther bay is in service. Add when that condition was last confirmed and link to the site update. Put “impact unverified” in the report when the site has yet to check. A blank field can look reassuring when a manager is skimming a long list.</p>
+<p>In the fictional portfolio, the loading bay door appears in the oldest group. A second issue in that group concerns a worn directional sign. Staff have confirmed that a temporary sign gives customers the same directions. A newer issue has interrupted customers’ use of an elevator and already sits in the site’s urgent response process. Those three records call for different decisions. The door may need a decision on a sourcing option, the sign has a documented interim arrangement, and a manager must keep the elevator response running through the site procedure regardless of the issue’s age.</p>
+<p>For each site, show the count in every age band and call out unresolved issues that still affect service. Keep the underlying counts visible when you add percentages. In the fictional example, two old issues among five open would show 40 percent, while two among ten would show 20 percent. Both locations still have two items to review. Put the problem, available workaround and decision needed on the page so a percentage cannot make the choice for you.</p>
+<p>Separate the repair wait from the decision wait. A part can have an expected delivery date several weeks out while an approval to source it elsewhere is already overdue. Record the next decision owner, decision due time and what the site will do while it waits. Where several sites are waiting for one supplier commitment, keep one regional action with links to the affected issues. Each site still carries its own confirmed service impact. The regional team then has a single decision to make and can see everyone affected by it.</p>
+<h2>Run the weekly review around decisions</h2>
+<p>Begin with issues that require immediate action under existing site procedures and confirm who is handling them. Next, review the open items with current customer impact, missing updates or a decision already due. Finally, scan the oldest band for aged issues that have fallen out of routine conversation. Ask for a current observation where the record is thin. A site should have a chance to correct the facts before the region moves staff, commits money or makes a customer promise based on the report.</p>
+<p>Use the Repair Backlog Review Card for the meeting. The first part sets the cutoff and reconciles movement. The second shows the fields that make each decision actionable. The final checklist gives the chair four tests before the review closes. Keep the decision list short by recording the site-level next step in the system people already use. If a regional approval is required, say who can give it and when the site will hear back.</p>
+<p>For the fictional loading bay, the manager could begin with a narrow decision. Confirm the supplier’s current promise, then ask the regional facilities lead to decide by Tuesday afternoon whether to price another approved option. Keep the temporary loading directions in place until staff verify that the nearer bay is ready for use under the property’s usual procedure. If the part arrives and the repair is signed off, that resolution belongs in the next roll-forward, along with the update to any customer instructions.</p>
+<p>At the next meeting, ask which decisions were made and which conditions changed. A portfolio may close many small repairs while its longest-running service interruptions hardly move. A decline in the oldest band is worth checking against the source records. Items can leave because repairs were verified, reporting scope changed or a data correction moved them to another band. The running record should explain which happened. When it does, the regional team can use the report to fix a problem a site has been carrying, with enough evidence to tell the next manager exactly where things stand.</p>
+<h2>Repair Backlog Review Card</h2><p>Use one copy for the portfolio cutoff. Repeat the movement and age check for each facility. Enter live details in the authorized maintenance system and use issue references on the shared card.</p>
+<h2>Set the cutoff and reconcile the count</h2>
+<table role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader" scope="col">Field</th>
+<th role="columnheader" scope="col">Record or resolve</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td data-label="Field" role="cell">Scope and snapshot</td>
+<td data-label="Record or resolve" role="cell">Region, site IDs, included issue types, cutoff with time zone and snapshot version.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Count in</td>
+<td data-label="Record or resolve" role="cell">Prior open total, new issues and reopenings. Note any inbound scope adjustment.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Count out</td>
+<td data-label="Record or resolve" role="cell">Verified resolutions and approved removals. Note any outbound scope adjustment.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Check the total</td>
+<td data-label="Record or resolve" role="cell">Prior open plus count in minus count out must equal ending open. Count an issue that enters and exits during the week in both movement columns.</td>
+</tr>
+</tbody>
+</table>
+<table role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader" scope="col">Age band</th>
+<th role="columnheader" scope="col">Record or resolve</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td data-label="Age band" role="cell">Under 7 days</td>
+<td data-label="Record or resolve" role="cell">Count open records with 0 through 6 whole elapsed days.</td>
+</tr>
+<tr role="row">
+<td data-label="Age band" role="cell">7–13 days</td>
+<td data-label="Record or resolve" role="cell">Count open records with 7 through 13 whole elapsed days.</td>
+</tr>
+<tr role="row">
+<td data-label="Age band" role="cell">14–27 days</td>
+<td data-label="Record or resolve" role="cell">Count open records with 14 through 27 whole elapsed days.</td>
+</tr>
+<tr role="row">
+<td data-label="Age band" role="cell">28 days or longer</td>
+<td data-label="Record or resolve" role="cell">Count open records with at least 28 whole elapsed days.</td>
+</tr>
+<tr role="row">
+<td data-label="Age band" role="cell">Unknown</td>
+<td data-label="Record or resolve" role="cell">Count separately and assign the missing start date for review. Include in ending open.</td>
+</tr>
+<tr role="row">
+<td data-label="Age band" role="cell">Oldest band movement</td>
+<td data-label="Record or resolve" role="cell">List issues that aged into the band and identify each exit and its reason.</td>
+</tr>
+</tbody>
+</table>
+<h2>Capture each decision</h2>
+<table role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader" scope="col">Field</th>
+<th role="columnheader" scope="col">Record or resolve</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td data-label="Field" role="cell">Issue and site</td>
+<td data-label="Record or resolve" role="cell">One unresolved issue ID, site ID, original report time and linked work orders.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Current effect</td>
+<td data-label="Record or resolve" role="cell">Service affected, available workaround, last confirmed time and supporting reference.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Decision and owner</td>
+<td data-label="Record or resolve" role="cell">Decision needed, named authorized owner and due time.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Next site update</td>
+<td data-label="Record or resolve" role="cell">Time and owner for the next local check or customer update under site procedure.</td>
+</tr>
+<tr role="row">
+<td data-label="Field" role="cell">Resolution</td>
+<td data-label="Record or resolve" role="cell">Verification reference and time, or approved removal reason and related issue reference.</td>
+</tr>
+</tbody>
+</table>
+<h2>Close the review</h2>
+<ul>
+<li><span aria-label="Unchecked">☐</span> Every site ties to the portfolio count, including unknown start dates.</li>
+<li><span aria-label="Unchecked">☐</span> Immediate issues are already with the right response owner.</li>
+<li><span aria-label="Unchecked">☐</span> Every selected decision has an owner and due time.</li>
+<li><span aria-label="Unchecked">☐</span> Site instructions and customer updates reflect the current verified condition.</li>
+</ul>
+<h2>Downloads</h2><ul><li><a download href="/writing/repair-backlog-aging-self-storage/repair-backlog-review-card.md">Repair Backlog Review Card Markdown</a></li><li><a download href="/writing/repair-backlog-aging-self-storage/article.md">Article Markdown</a></li></ul></div></article><section class="article-support" aria-label="Author and related reading"><div class="author-module"><div><p class="card-label">About the author</p><h2>Jared Mastroianni</h2></div><div><p>Chief Operating Officer of modSTORAGE and CEO and Founder of Facily.ai. Jared writes from the intersection of self-storage operations, accountable artificial intelligence, and operator-shaped software.</p><a href="/about/" class="text-link" rel="author">Read the verified executive profile <span aria-hidden="true">→</span></a></div></div><div class="related-reading"><div class="section-kicker"><span>+</span><p>Related reading</p></div><div class="related-grid"><article><p class="card-label">Operating practice</p><h3><a href="/writing/portable-moving-container-dropoff-self-storage/">Before a Moving Container Arrives at Your Storage Facility</a></h3><p>A front-desk procedure for deciding where a portable moving container can go and keeping customer routes clear through pickup.</p><a href="/writing/portable-moving-container-dropoff-self-storage/" class="text-link" aria-label="Read the article: Before a Moving Container Arrives at Your Storage Facility">Read the article <span aria-hidden="true">→</span></a></article><article><p class="card-label">Operating practice</p><h3><a href="/writing/ai-spoken-quote-readback-self-storage/">The Quote Is Correct. What Did the Storage AI Say?</a></h3><p>An architecture and listening test for storage operators who need AI phone quotes to preserve prices, conditions and deadlines.</p><a href="/writing/ai-spoken-quote-readback-self-storage/" class="text-link" aria-label="Read the article: The Quote Is Correct. What Did the Storage AI Say?">Read the article <span aria-hidden="true">→</span></a></article><article><p class="card-label">Operating practice</p><h3><a href="/writing/self-storage-repeat-repair-warranty-callback/">When the Same Storage Door Needs a Second Repair</a></h3><p>A portfolio workflow for linking repeat repairs, preserving warranty notice and reviewing charges without delaying customer service.</p><a href="/writing/self-storage-repeat-repair-warranty-callback/" class="text-link" aria-label="Read the article: When the Same Storage Door Needs a Second Repair">Read the article <span aria-hidden="true">→</span></a></article></div></div></section></main><footer><div><strong>Jared Mastroianni</strong><span>Self-storage operations and technology</span></div><nav aria-label="Footer navigation"><a href="/about/">About</a><a href="/modstorage/">modSTORAGE</a><a href="/writing/">Writing</a><a href="/research/">Research</a><a href="/speaking/">Speaking</a><a href="/contact/">Contact</a><a href="/financial-profile-and-disclosures/">Financial disclosures</a><a href="/media/">Media kit</a><a href="/photos/">Photos</a><a href="/assets/">Assets</a><a href="/publishing-principles/">Publishing principles</a><a href="/feed.xml" type="application/rss+xml">RSS feed</a></nav><p>Facts and product status last reviewed 22 August 2026.</p></footer></body></html>
